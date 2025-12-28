@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ThinkSpace - Settings/Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#2563EB","primary-hover": "#1D4ED8",
+                    "background-light": "#F3F4F6","surface-light": "#FFFFFF",
+                    "border-light": "#E5E7EB",
+                },
+                fontFamily: {
+                    "display": ["Inter", "sans-serif"],
+                    "body": ["Inter", "sans-serif"],
+                },
+                borderRadius: {
+                    "xl": "0.75rem",
+                    "2xl": "1rem",
+                }
+            },
+        },
+    }
+</script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="bg-background-light text-slate-900 h-screen flex flex-col font-display antialiased selection:bg-primary selection:text-white">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-border-light bg-surface-light px-6 py-3 shrink-0 z-20 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg class="h-full w-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 text-lg font-bold tracking-tight">ThinkSpace</h2>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-slate-500 hover:text-primary text-sm font-medium transition-colors" href="#">Dashboard</a>
+<a class="text-slate-500 hover:text-primary text-sm font-medium transition-colors" href="#">Canvas</a>
+<a class="text-slate-500 hover:text-primary text-sm font-medium transition-colors" href="#">Templates</a>
+</nav>
+<div class="h-5 w-px bg-slate-200 hidden md:block"></div>
+<div class="flex gap-3 items-center">
+<button class="flex items-center justify-center rounded-full size-9 text-slate-500 hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-full size-9 text-slate-500 hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</button>
+<div class="size-9 rounded-full bg-slate-200 border border-slate-200 overflow-hidden cursor-pointer hover:ring-2 hover:ring-primary/20 transition-all">
+<div class="w-full h-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVXTF1eycZVLr79diGiRtxVsxGUKa9MmrTM-1ORhZhYCT-d2I9CX7VqAtkyPqZHUlie3PW5IwH03pulTFHOBVTAeVuinfOwYhiZDzFxuMO1AZ-ZT3Xbqgcj_LE6UJh-SiZfhTg6meqnvRETG0aSFkrI3sKKllCzjAgqosZZ1w4hSLw762od_KJ8JhnJnaB9SPafc2dxfcOm5cwoYAemtUDFZZUQpJImmv0R0Ko1EDcMehBY7XR7gVJl64V8pJIuO-zViYLiTBZxr5q");'></div>
+</div>
+</div>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<aside class="hidden lg:flex flex-col w-64 border-r border-border-light bg-surface-light py-6 px-3 gap-6 overflow-y-auto">
+<div class="px-3">
+<h1 class="text-slate-900 text-xl font-bold">Settings</h1>
+<p class="text-slate-500 text-xs mt-1">Manage preferences &amp; integrations</p>
+</div>
+<nav class="flex flex-col gap-0.5">
+<a class="flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[20px] text-slate-400 group-hover:text-primary">person</span>
+<span class="text-sm font-medium">Account</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-md bg-blue-50 text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px] font-variation-settings-fill">smart_toy</span>
+<span class="text-sm font-medium">AI Integration</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[20px] text-slate-400 group-hover:text-primary">palette</span>
+<span class="text-sm font-medium">Appearance</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[20px] text-slate-400 group-hover:text-primary">grid_view</span>
+<span class="text-sm font-medium">Canvas Behavior</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[20px] text-slate-400 group-hover:text-primary">notifications</span>
+<span class="text-sm font-medium">Notifications</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-md text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors group" href="#">
+<span class="material-symbols-outlined text-[20px] text-slate-400 group-hover:text-primary">lock</span>
+<span class="text-sm font-medium">Security</span>
+</a>
+</nav>
+<div class="mt-auto px-2">
+<div class="p-4 rounded-xl bg-gradient-to-br from-blue-50 to-white border border-blue-100">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined text-lg">star</span>
+<span class="text-xs font-bold uppercase tracking-wider">Pro Plan</span>
+</div>
+<div class="w-full bg-blue-100 h-1.5 rounded-full mb-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 80%"></div>
+</div>
+<p class="text-xs text-slate-500 mb-3">80% of monthly tokens used</p>
+<button class="w-full py-1.5 px-3 bg-white border border-blue-200 hover:border-primary text-primary hover:bg-blue-50 text-xs font-semibold rounded-md transition-all shadow-sm">
+                    Upgrade Limit
+                </button>
+</div>
+</div>
+</aside>
+<main class="flex-1 overflow-y-auto bg-background-light">
+<div class="max-w-4xl mx-auto px-4 md:px-10 py-8 flex flex-col gap-8">
+<div class="lg:hidden flex items-center gap-2 text-sm text-slate-500">
+<span>Settings</span>
+<span class="material-symbols-outlined text-[10px]">arrow_forward_ios</span>
+<span class="text-slate-900 font-medium">AI Integration</span>
+</div>
+<div>
+<h1 class="text-2xl font-bold text-slate-900">AI Integration</h1>
+<p class="text-slate-500 mt-1">Manage your connected AI providers and model preferences.</p>
+</div>
+<section class="flex flex-col sm:flex-row gap-6 items-center justify-between p-6 rounded-xl bg-white border border-slate-200 shadow-sm">
+<div class="flex items-center gap-5 w-full sm:w-auto">
+<div class="relative shrink-0">
+<div class="size-16 bg-center bg-no-repeat bg-cover rounded-full ring-4 ring-white shadow-sm" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBrhCyKuMxFIENVsCFb43g704_j_HGacO4tp0HkG3iPHTOOExvhzLB0Cja0bXCQ7Txu8GXlLW7vyqoeE705BIcl8hzS3XG3knJUyCzLJUKPAYCie5wN0gvlkYDeH93n9cpPyRXbHrD8l-bozquQ1kD_7mjmzVkI4sNDejzxnaXh63TsmHYT3YhpTs7fVbTxHvBqnMbYtkiGxW9Ktos5IHxUELj8ozKJBmuEQm775DfbCAV4KHGp9-Yffu3Ft8ph2T_eQV5-dxOQzU3m");'></div>
+<div class="absolute bottom-0 right-0 size-4 bg-green-500 border-2 border-white rounded-full"></div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900">Alex Chen</h3>
+<p class="text-slate-500 text-sm">alex.chen@thinkspace.com</p>
+</div>
+</div>
+<button class="shrink-0 w-full sm:w-auto flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 rounded-lg transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">manage_accounts</span>
+                    Manage Account
+                </button>
+</section>
+<section class="flex flex-col gap-6">
+<div class="rounded-xl bg-white border border-slate-200 shadow-sm overflow-hidden transition-all hover:shadow-md">
+<div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-600 border border-emerald-100">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-slate-900">OpenAI</h3>
+<p class="text-xs text-slate-500 mt-0.5">GPT-4, GPT-3.5 Turbo</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+<span class="size-2 rounded-full bg-emerald-500"></span>
+                            Connected
+                        </span>
+</div>
+<div class="p-6 bg-slate-50/50 space-y-6">
+<div class="space-y-2">
+<label class="text-sm font-medium text-slate-700">API Key</label>
+<div class="relative">
+<input class="w-full pl-10 pr-24 py-2.5 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-slate-400" readonly="" type="password" value="sk-xxxxxxxxxxxxxxxxxxxxxxxx"/>
+<div class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">key</span>
+</div>
+<div class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1">
+<button class="p-1.5 text-slate-400 hover:text-slate-600 rounded-md transition-colors" title="Show key">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 rounded-md transition-colors border border-slate-200">
+                                        Update
+                                    </button>
+</div>
+</div>
+<p class="text-xs text-slate-500 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+                                Your key is encrypted and stored locally.
+                            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="text-sm font-medium text-slate-700">Default Model</label>
+<div class="relative">
+<select class="w-full pl-3 pr-10 py-2.5 appearance-none bg-white border border-slate-300 rounded-lg text-sm text-slate-900 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none cursor-pointer">
+<option>GPT-4o (Reasoning)</option>
+<option>GPT-4 Turbo</option>
+<option>GPT-3.5 Turbo</option>
+</select>
+<div class="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-slate-500">
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-medium text-slate-700">Max Tokens</label>
+<input class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none" type="number" value="2048"/>
+</div>
+</div>
+</div>
+</div>
+<div class="rounded-xl bg-white border border-slate-200 shadow-sm overflow-hidden opacity-100 hover:border-primary/50 transition-colors">
+<div class="p-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100">
+<span class="material-symbols-outlined text-2xl">auto_awesome</span>
+</div>
+<div>
+<h3 class="text-base font-bold text-slate-900">Google Gemini</h3>
+<p class="text-xs text-slate-500 mt-0.5">Gemini Pro, Ultra</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 border border-slate-200">
+                            Disconnected
+                        </span>
+</div>
+<div class="px-6 pb-6 pt-0 space-y-4">
+<div class="space-y-2">
+<label class="text-sm font-medium text-slate-700">API Key</label>
+<div class="flex gap-2">
+<input class="flex-1 px-4 py-2.5 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none placeholder:text-slate-400" placeholder="Enter your Gemini API Key" type="text"/>
+<button class="px-5 py-2.5 bg-primary hover:bg-primary-hover text-white text-sm font-semibold rounded-lg shadow-sm transition-all">
+                                    Connect
+                                </button>
+</div>
+<a class="inline-flex items-center gap-1 text-xs text-primary hover:text-primary-hover font-medium mt-1" href="#">
+                                Get your API key from Google AI Studio
+                                <span class="material-symbols-outlined text-[12px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="space-y-4">
+<h2 class="text-lg font-bold text-slate-900">Preferences</h2>
+<div class="rounded-xl bg-white border border-slate-200 shadow-sm overflow-hidden divide-y divide-slate-100">
+<div class="p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="p-2 bg-slate-100 rounded-lg text-slate-500">
+<span class="material-symbols-outlined text-[24px]">dark_mode</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-900">Dark Mode</p>
+<p class="text-xs text-slate-500">Switch between light and dark themes</p>
+</div>
+</div>
+<div class="relative inline-block w-11 h-6 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-2 border-slate-300 appearance-none cursor-pointer top-0.5 left-0.5 transition-all duration-200" id="dark-mode-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-slate-200 cursor-pointer" for="dark-mode-toggle"></label>
+</div>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="p-2 bg-slate-100 rounded-lg text-slate-500">
+<span class="material-symbols-outlined text-[24px]">grid_4x4</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-900">Show Grid</p>
+<p class="text-xs text-slate-500">Display background grid on canvas</p>
+</div>
+</div>
+<div class="relative inline-block w-11 h-6 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-2 border-slate-300 appearance-none cursor-pointer top-0.5 left-0.5 transition-all duration-200" id="grid-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-slate-200 cursor-pointer" for="grid-toggle"></label>
+</div>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="p-2 bg-slate-100 rounded-lg text-slate-500">
+<span class="material-symbols-outlined text-[24px]">save</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-900">Auto-Save</p>
+<p class="text-xs text-slate-500">Automatically save changes every 2 minutes</p>
+</div>
+</div>
+<div class="relative inline-block w-11 h-6 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-2 border-slate-300 appearance-none cursor-pointer top-0.5 left-0.5 transition-all duration-200" id="save-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-slate-200 cursor-pointer" for="save-toggle"></label>
+</div>
+</div>
+</div>
+</section>
+<section class="pt-6 border-t border-slate-200 mb-8">
+<h2 class="text-lg font-bold text-red-600 mb-4">Danger Zone</h2>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-5 rounded-xl border border-red-200 bg-red-50">
+<div>
+<p class="text-sm font-bold text-slate-900">Delete Account</p>
+<p class="text-xs text-slate-600 mt-1 max-w-md">Permanently remove your Personal Account and all of its contents from the ThinkSpace platform. This action is not reversible.</p>
+</div>
+<button class="shrink-0 px-4 py-2 bg-white border border-red-200 text-red-600 text-sm font-semibold rounded-lg hover:bg-red-50 hover:border-red-300 transition-colors shadow-sm">
+                        Delete Account
+                    </button>
+</div>
+</section>
+</div>
+</main>
+</div>
+
+</body></html>

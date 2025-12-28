@@ -1,0 +1,12 @@
+body { font-family: 'Inter', sans-serif; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+.toggle-checkbox:checked {
+    right: 0;
+    border-color: #2563EB;
+}
+.toggle-checkbox:checked + .toggle-label {
+    background-color: #2563EB;
+}
